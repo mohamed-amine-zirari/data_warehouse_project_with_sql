@@ -1,13 +1,9 @@
 /*
-===============================================================================
-**DDL Script:** Create Silver Tables
-===============================================================================
 **Script Purpose:**
 
 This script creates tables within the `silver` schema, dropping any existing tables before recreating them.
 
 Run this script to redefine the DDL structure of the Silver tables.
-===============================================================================
 */
 
 IF OBJECT_ID('silver.crm_cust_info', 'U') IS NOT NULL
