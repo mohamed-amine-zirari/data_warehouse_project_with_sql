@@ -5,7 +5,7 @@ The Gold Layer is the business-level data representation, structured to support 
 
 ---
 
-### 1. **gold.dim_customers**
+### 1. **gold.dimention_customers**
 - **Purpose:** Stores customer details enriched with demographic and geographic data.
 - **Columns:**
 
@@ -24,7 +24,7 @@ The Gold Layer is the business-level data representation, structured to support 
 
 ---
 
-### 2. **gold.dim_products**
+### 2. **gold.dimention_products**
 - **Purpose:** Provides information about the products and their attributes.
 - **Columns:**
 
@@ -51,8 +51,8 @@ The Gold Layer is the business-level data representation, structured to support 
 | Column Name     | Data Type     | Description                                                                                   |
 |-----------------|---------------|-----------------------------------------------------------------------------------------------|
 | order_number    | NVARCHAR(50)  | A unique alphanumeric identifier for each sales order (e.g., 'SO54496').                      |
-| product_key     | INT           | Surrogate key linking the order to the product dimension table.                               |
-| customer_key    | INT           | Surrogate key linking the order to the customer dimension table.                              |
+| product_surrogate_key     | INT           | Surrogate key linking the order to the product dimension table.                               |
+| customer_surrogate_key    | INT           | Surrogate key linking the order to the customer dimension table.                              |
 | order_date      | DATE          | The date when the order was placed.                                                           |
 | shipping_date   | DATE          | The date when the order was shipped to the customer.                                          |
 | due_date        | DATE          | The date when the order payment was due.                                                      |
